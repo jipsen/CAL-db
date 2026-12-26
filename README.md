@@ -4,6 +4,8 @@ This collection of GitHub markdown pages contains information about classes of u
 
 The main page is [files/index.html.md](files/index.html.md).
 
+**Companion project:** [Universal-Algebra-in-Lean](https://github.com/jipsen/Universal-Algebra-in-Lean) develops formal universal algebra and algebraic logic infrastructure in Lean 4, including equational and Horn theories, automated algebraic constructions, and interoperability with Mathlib.
+
 Contributions are welcome: clone the repository, edit or add pages, and submit a pull request.
 
 ## How to cite
