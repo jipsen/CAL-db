@@ -47,8 +47,8 @@ Example 1:
 |[Congruence extension property](congruence_extension_property.md)    |no |
 |[Definable principal congruences](definable_principal_congruences.md)  |no |
 |[Equationally def. pr. cong.](equationally_def._pr._cong.md)      |no |
-|[Amalgamation property](amalgamation_property.md)            |no |
-|[Strong amalgamation property](strong_amalgamation_property.md)     |no |
+|[Amalgamation property](amalgamation_property.md)            |no [JS2027] |
+|[Strong amalgamation property](strong_amalgamation_property.md)     |no [JS2027] |
 |[Epimorphisms are surjective](epimorphisms_are_surjective.md)      | |
 ## Finite members
 
@@ -90,6 +90,8 @@ The counts through order 5 agree with the computational enumeration in Universal
 
 
 ## References
+
+[JS2027] Peter Jipsen, Simon Santschi, ***Residuated lattices do not have the amalgamation property***, Algebra Universalis **88**, Article 8 (2027). [DOI](https://doi.org/10.1007/s00012-026-00956-5).
 
 
 Hiroakira Ono, Yuichi Komori, ***Logics without the contraction rule***,
