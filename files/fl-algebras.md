@@ -55,6 +55,14 @@ Number of members with $n$ elements, counted up to isomorphism.
 | 2 | 2 |
 | 3 | 9 |
 
+The counts above are for the expanded FL signature, including the additional designated constant.
+
+For a residuated lattice $A$, the nonisomorphic choices of this constant correspond to the orbits of $\operatorname{Aut}(A)$ on $A$.
+
+Naming a constant does not change the congruence lattice, so subdirect irreducibility and simplicity are unchanged under such expansions. However, the numbers of isomorphism types can increase.
+
+The enumeration in [small residuated lattices](small_residuated_lattices.md) uses the RL signature without the additional constant. Its counts should therefore not be transferred directly to FL-algebras.
+
 ## Subclasses
 [Bounded residuated lattices](bounded_residuated_lattices.md) subvariety
 

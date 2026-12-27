@@ -54,18 +54,23 @@ Example 1:
 
 Number of members with $n$ elements, counted up to isomorphism.
 
-| $n$ | members |
-|--:|--:|
-| 1 | 1 |
-| 2 | 1 |
-| 3 | 3 |
-| 4 | 20 |
-| 5 | 149 |
-| 6 | 1488 |
-| 7 | 18554 |
-| 8 | 295292 |
+| $n$ | members | SI | simple |
+|--:|--:|--:|--:|
+| 1 | 1 | 0 | 0 |
+| 2 | 1 | 1 | 1 |
+| 3 | 3 | 3 | 2 |
+| 4 | 20 | 19 | 13 |
+| 5 | 149 | 148 | 97 |
+| 6 | 1488 | — | — |
+| 7 | 18554 | — | — |
+| 8 | 295292 | — | — |
 
-[Small residuated lattices](small_residuated_lattices.md)
+A dash indicates that a count is not supplied here.
+SI denotes nontrivial subdirectly irreducible members; simple members are also nontrivial.
+
+The counts through order 5 agree with the computational enumeration in Universal Algebra in Lean, version 0.14.1. The enumeration was independently checked computationally, and the individual algebra tables were checked by evaluation in Lean. Global exhaustion up to isomorphism has not been formally proved in Lean.
+
+[Small residuated lattices](small_residuated_lattices.md): catalogues, subclass counts, verification methods and citation.
 
 ## Subclasses
 [Commutative residuated lattices](commutative_residuated_lattices.md) 

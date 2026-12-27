@@ -46,14 +46,24 @@ Example 1: The negative cone of any l-group, e.g., $\mathbb Z^-$
 
 Number of members with $n$ elements, counted up to isomorphism.
 
-| $n$ | members |
-|--:|--:|
-| 1 | 1 |
-| 2 | 1 |
-| 3 | 2 |
-| 4 | 9 |
-| 5 | 49 |
-| 6 | 364 |
+| $n$ | members | SI | simple |
+|--:|--:|--:|--:|
+| 1 | 1 | 0 | 0 |
+| 2 | 1 | 1 | 1 |
+| 3 | 2 | 2 | 1 |
+| 4 | 9 | 8 | 4 |
+| 5 | 49 | 48 | 24 |
+| 6 | 364 | — | — |
+
+SI and simple counts exclude the trivial algebra.
+A dash indicates that a count is not supplied here.
+The SI and simple counts through order 5 are obtained
+from the computationally verified catalogue in
+Universal Algebra in Lean, version 0.14.1.
+
+See [small residuated lattices](small_residuated_lattices.md)
+for the catalogue, counting conventions and verification
+methods.
 
 ## Subclasses
 [commutative integral residuated lattices](commutative_integral_residuated_lattices.md)

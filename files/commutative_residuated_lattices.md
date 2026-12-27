@@ -50,16 +50,26 @@ Example 1:
 
 Number of members with $n$ elements, counted up to isomorphism.
 
-| $n$ | members |
-|--:|--:|
-| 1 | 1 |
-| 2 | 1 |
-| 3 | 3 |
-| 4 | 16 |
-| 5 | 100 |
-| 6 | 794 |
-| 7 | 7493 |
-| 8 | 84961 |
+| $n$ | members | SI | simple |
+|--:|--:|--:|--:|
+| 1 | 1 | 0 | 0 |
+| 2 | 1 | 1 | 1 |
+| 3 | 3 | 3 | 2 |
+| 4 | 16 | 15 | 9 |
+| 5 | 100 | 99 | 58 |
+| 6 | 794 | — | — |
+| 7 | 7493 | — | — |
+| 8 | 84961 | — | — |
+
+SI and simple counts exclude the trivial algebra.
+A dash indicates that a count is not supplied here.
+The SI and simple counts through order 5 are obtained
+from the computationally verified catalogue in
+Universal Algebra in Lean, version 0.14.1.
+
+See [small residuated lattices](small_residuated_lattices.md)
+for the catalogue, counting conventions and verification
+methods.
 
 ## Subclasses
 [Commutative distributive residuated lattices](commutative_distributive_residuated_lattices.md) 
